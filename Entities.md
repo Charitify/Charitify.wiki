@@ -127,7 +127,7 @@
  {
   City,
   Amount,
-  Author, |incognito 
+  Author |incognito,
   Sex, 
   Age, 
   Date,
