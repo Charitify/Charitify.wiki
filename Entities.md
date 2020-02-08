@@ -103,7 +103,7 @@
       "https://placeimg.com/300/300/any"
     ],
     "title": "Short-named recent news",
-    "description": "These guys rise a pound of vegetables. They like vegetables and long text under photos.",
+    "description": "These guys rise a pound of vegetables. They like vegetables and long text under photos.", 
     "orgHead": "Tina Kandelaki",
     "orgHeadSrc": "https://placeimg.com/30/30/people",
     "organization": "ORG giant charity organization of big Charitify company"
