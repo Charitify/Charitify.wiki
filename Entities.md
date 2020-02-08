@@ -109,3 +109,27 @@
     "organization": "ORG giant charity organization of big Charitify company"
 }
 ```
+
+## possible extra fields:
+### Charity, Organization:
+{
+ Created_at, 
+ Tags, 
+}
+
+### Recent news:
+{
+ Date,
+}
+
+### Progress details:
+[
+ {
+  City,
+  Amount,
+  Author, |incognito 
+  Sex, 
+  Age, 
+  Date,
+ }
+]
