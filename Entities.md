@@ -21,40 +21,228 @@
 }
 ```
 
-* # Charity:
+* # Fund:
 ```js
 {
   "id": "id",
-  "avatars": [
-    "https://placeimg.com/30/30/tech",
-    "https://placeimg.com/30/30/people",
-    "https://placeimg.com/30/30/any"
-  ],
-  "title": "Short-named charity",
-  "description": "Description of an charity that explains the major purpose of the current charity and also makes space more filled out by the long text inside.",
-  "percent": 25,
-  "org_head": "Tinaramisimuss el-de-la Kandelakinuskas",
-  "org_head_avatar": "https://placeimg.com/30/30/people",
-  "organization": "ORG of charity",
-  "documents": [
-    "https://placeimg.com/300/300/tech",
-    "https://placeimg.com/300/300/people",
-    "https://placeimg.com/300/300/any"
-  ],
-  "photos": [
-    "https://placeimg.com/30/30/tech",
-    "https://placeimg.com/30/30/people",
-    "https://placeimg.com/30/30/any"
-  ],
+
+  "type": "animal",
+  
+  "is_liked": true,
+
+  "tags": ["Дім", "Сірка", "тварини", "безпритульні"],
+
+  "likes": 2,
+  "views": 12,
+
+  "updated_at": "2020-02-09T12:30:55.596Z",
+  "created_at": "2020-02-09T12:30:55.596Z",
+
+  "title": "Збережемо тварин разом",
+  "subtitle": "Збір грошей на допомогу безпритульним тваринам",
+  "description": "Терміново шукаємо добрі руки 🤲🥰\nБадді підкинули під кафе біля самої траси!\nБіля нього були тільки залишки черствого хліба... 💔\nЗа що можна було покинути малюка напризволяще? 🥺\nВ чому він міг провинитися? Йому всього 2 місяці.\nЗараз буде проходити обробку від паразитів та вакцинацію 💉",
+
+  "need_sum": 2000000,
+  "curremt_sum": 350000,
+  "currency": "₴",
+
   "location": {
     "lat": 48.9226,
     "lng": 24.7111,
+    "short": "UA",
     "country": "Ukraine",
     "city": "Ivano-Frankivsk",
     "address": "Stusa 1"
   },
-  "created_at": "2020-02-09T12:30:55.596Z",
-  "tags": ["org", "animals", "help", "need", "other looooooooong tag"]
+
+  "organization": {
+    "id": "id",
+    "name": "Дім Сірка",
+    "phone": "+38 (093) 205-43-92",
+    "avatar": "https://placeimg.com/30/30/tech",
+    "head_id": "id",
+    "head_name": "Tinaramisimuss el-de-la Kandelakinuskas",
+    "head_avatar": "https://placeimg.com/50/50/people"
+  },
+
+  "avatars": [
+    {
+      "id": "id",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/people"
+    },
+    {
+      "id": "id",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/people",
+      "src2x": "https://placeimg.com/1000/1000/people"
+    },
+    {
+      "id": "id",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/people",
+      "src2x": "https://placeimg.com/1000/1000/people"
+    }
+  ],
+
+  "animal": {
+    "id": "id",
+    "name": "Волтер",
+    "breed": "Jack Russell Terrier",
+    "birth": "2017-02-09T12:30:55.596Z",
+    "sex": "male",
+    "sterilization": false,
+    "character": "Дуже грайливий і милий песик. Любить проводити час з іншими собаками, дуже любить гратись з дітьми",
+    "character_short": "😃",
+
+    "avatars": [
+      {
+        "id": "id",
+        "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+        "src": "https://placeimg.com/300/300/people"
+      },
+      {
+        "id": "id",
+        "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+        "src": "https://placeimg.com/300/300/people",
+        "src2x": "https://placeimg.com/1000/1000/people"
+      }
+    ],
+    
+    "lifestory": [
+      {
+        "date": "2017-02-09T12:30:55.596Z",
+        "title": "Його перший день народження"
+      },
+      {
+        "date": "2017-05-09T12:30:55.596Z",
+        "title": "Ми приютили його з вулиці"
+      },
+      {
+        "date": "2017-09-09T12:30:55.596Z",
+        "title": "Зробили вакцинацію проти бліх"
+      },
+      {
+        "date": "2018-01-09T12:30:55.596Z",
+        "title": "Знайшов для себе улюблену іграшку"
+      }
+    ],
+
+    "vaccination": [
+      {
+        "done": true,
+        "title": "Від бліх"
+      },
+      {
+        "done": true,
+        "title": "Від паразитів"
+      },
+      {
+        "done": false,
+        "title": "Від грибків"
+      }
+    ]
+  },
+
+  "donators": [
+    {
+      "id": "id",
+      "name": "Добра людина",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 5,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    },
+    {
+      "id": "id",
+      "name": "Микола Петрович",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 15,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    },
+    {
+      "id": "id",
+      "name": "Добра людина",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 235.45,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    },
+    {
+      "id": "id",
+      "name": "Микола Петрович",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 105,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    },
+    {
+      "id": "id",
+      "name": "Добра людина",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 1235,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    }
+  ],
+
+  "documents": [
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech",
+      "src2x": "https://placeimg.com/1000/1000/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech",
+      "src2x": "https://placeimg.com/1000/1000/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech"
+    }
+  ],
+
+  "media": [
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech",
+      "src2x": "https://placeimg.com/1000/1000/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech"
+    }
+  ]
 }
 ```
 
@@ -62,70 +250,298 @@
 ```js
 {
   "id": "id",
-  "avatars": [
-    "https://placeimg.com/30/30/tech",
-    "https://placeimg.com/30/30/people",
-    "https://placeimg.com/30/30/any"
+
+  "name": "Дім Сірка",
+
+  "is_liked": false,
+  
+  "tags": ["Дім", "Сірка", "тварини", "безпритульні"],
+  
+  "likes": 2,
+  "views": 12,
+
+  "avatar": "https://placeimg.com/30/30/people",
+  "avatarBig": "https://placeimg.com/300/300/people",
+
+  "updated_at": "2020-02-09T12:30:55.596Z",
+  "created_at": "2020-02-09T12:30:55.596Z",
+
+  "title": "Організація Добра",
+  "subtitle": "Організація Добра – благодійний фонд, який опікується долею безпритульних котиків та песиків. Пропонуємо вам відвідати наш притулок, який знаходиться у Львові, вул. Сахарова 3",
+  "description": "Організація Добра – благодійний фонд, який опікується долею безпритульних котиків та песиків. Пропонуємо вам відвідати наш притулок, який знаходиться у Львові, вул. Сахарова 3 Організація Добра – благодійний фонд, який опікується долею безпритульних котиків та песиків.",
+  
+  "need_sum": 20000,
+  "curremt_sum": 3500,
+  "currency": "₴",
+  
+  "head": {
+    "id": "id",
+    "name": "Tinaramisimuss el-de-la Kandelakinuskas",
+    "avatar": "https://placeimg.com/50/50/people"
+  },
+
+  "news": [
+    {
+       "id": "id1",
+       "src": "https://placeimg.com/50/50/people",
+       "likes": 3,
+       "is_liked": true,
+       "title": "Ми поставили нові будки і пофарбували їх",
+       "subtitle": "Сьогодні була хороша погода і пара зайвих рук для того, щоб обладнати дім наших менших. Вини бігали навколо нас з цікавістю, напевне хотіли вже поскоріш побачити результат.",
+       "created_at": "2020-04-04T12:30:55.596Z"
+    },
+    {
+      "id": "id2",
+      "src": "https://placeimg.com/50/50/people",
+      "likes": 1,
+      "is_liked": false,
+      "title": "завезли корм",
+      "subtitle": "дякуючи вам ми закупили нові коробки корму",
+      "created_at": "2020-04-04T12:30:55.596Z"
+   },
+   {
+       "id": "id3",
+       "src": "https://placeimg.com/50/50/people",
+       "likes": 0,
+       "is_liked": false,
+       "title": "3 песиків взяли додому!",
+       "subtitle": "Троє наших улюбленців нарешті знайшли свої доми",
+       "created_at": "2020-04-04T12:30:55.596Z"
+    },
+    {
+      "id": "id4",
+      "src": "https://placeimg.com/50/50/people",
+      "likes": 23,
+      "is_liked": true,
+      "title": "маленкій Доретті зробили операцію на лапку.",
+      "subtitle": "лікарі сказали, що операція пройшла успішно. Скоро Доретті буде бігати разом з усіма друзями.",
+      "created_at": "2020-04-04T12:30:55.596Z"
+   },
+   {
+      "id": "id5",
+      "src": "https://placeimg.com/50/50/people",
+      "likes": 0,
+      "is_liked": false,
+      "title": "Вже пізня година, надобраніч.",
+      "subtitle": "Всі наші лапки смачно повечеряли і лягли спати. До завтра з новими силами!",
+      "created_at": "2020-04-04T12:30:55.596Z"
+    }
   ],
-  "title": "Short-named org",
-  "description": "Description of an organization that explains the major activities of the current organization and also makes space more filled out by the long text inside.",
-  "trust_rate": 6.2,
-  "percent": 25,
-  "org_head": "Tinaramisimuss el-de-la Kandelakinuskas",
-  "org_head_avatar": "https://placeimg.com/30/30/people",
-  "organization": "ORG of charity",
-  "documents": [
-    "https://placeimg.com/300/300/tech",
-    "https://placeimg.com/300/300/people",
-    "https://placeimg.com/300/300/any"
+  
+  "contacts": [
+    {
+      "type": "phone",
+      "title": "+38 (093) 455-32-12",
+      "value": "+38 (093) 455-32-12"
+    },
+    {
+      "type": "email",
+      "title": "sergey.zastrow@gmail.com",
+      "value": "sergey.zastrow@gmail.com"
+    },
+    {
+      "type": "location",
+      "title": "Львів, Україна",
+      "value": "http://maps.google.com/?daddr=Львів,+Україна"
+    },
+    {
+      "type": "telegram",
+      "title": "Telegram",
+      "value": "https://t.me/joinchat/AAAAAE9B8u_wO9d4NiJp3w"
+    },
+    {
+      "type": "facebook",
+      "title": "Facebook",
+      "value": "https://www.facebook.com/groups/3544553825618540"
+    },
+    {
+      "type": "viber",
+      "title": "Viber",
+      "value": "viber://forward?text=Check%20this%20out%3A%20%20https%3A%2F%2Fwww.viber.com%2Fblog%2F2017-06-25%2Finvite-friends-your-group-chat%2F"
+    }
   ],
-  "photos": [
-    "https://placeimg.com/30/30/tech",
-    "https://placeimg.com/30/30/people",
-    "https://placeimg.com/30/30/any"
-  ],
+
   "location": {
     "lat": 48.9226,
     "lng": 24.7111,
+    "short": "UA",
     "country": "Ukraine",
     "city": "Ivano-Frankivsk",
-    "address": "Stusa 1"
+    "address": "Stusa 1",
+    "virtual_tour": "https://www.google.com/maps/embed?pb=!4v1584897060810!6m8!1m7!1skKRg7TofqDSsrkcJRbBDug!2m2!1d48.89874683261886!2d24.75621937486022!3f291.2976377703877!4f-17.03315422439765!5f0.7820865974627469",
+    "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d20985.072890836364!2d24.74703549119322!3d48.8937812401519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4730c391910041fd%3A0x6a789a2223e12e2d!2sBo%20Dim%20Sirka%20.%20Prytulok!5e0!3m2!1sen!2sus!4v1584897512173!5m2!1sen!2sus"
   },
-  "created_at": "2020-02-09T12:30:55.596Z",
-  "tags": ["org", "animals", "help", "need", "other looooooooong tag"]
+
+  "avatars": [
+    {
+      "id": "id",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/people"
+    },
+    {
+      "id": "id",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/people",
+      "src2x": "https://placeimg.com/1000/1000/people"
+    },
+    {
+      "id": "id",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/people",
+      "src2x": "https://placeimg.com/1000/1000/people"
+    }
+  ],
+
+  "funds": [
+    {
+      "id": "id",
+      "type": "animal",
+      "title": "Допоможи Сірку",
+      "city": "Львів",
+      "currency": "₴",
+      "need_sum": 20000,
+      "curremt_sum": 3500
+    },
+    {
+      "id": "id",
+      "type": "animal",
+      "title": "Допоможи Сірку",
+      "city": "Львів",
+      "currency": "₴",
+      "need_sum": 20000,
+      "curremt_sum": 3500
+    },
+    {
+      "id": "id",
+      "type": "animal",
+      "title": "Допоможи Сірку",
+      "city": "Львів",
+      "currency": "₴",
+      "need_sum": 20000,
+      "curremt_sum": 3500
+    },
+    {
+      "id": "id",
+      "type": "other",
+      "title": "Збираємо кошти на корм для 100 собак і кішок",
+      "city": "Львів",
+      "currency": "₴",
+      "need_sum": 9000000,
+      "curremt_sum": 350000
+    },
+    {
+      "id": "id",
+      "type": "animal",
+      "title": "Допоможи Сірку",
+      "city": "Львів",
+      "currency": "₴",
+      "need_sum": 20000,
+      "curremt_sum": 3500
+    }
+  ],
+
+  "donators": [
+    {
+      "id": "id",
+      "name": "Добра людина",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 5,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    },
+    {
+      "id": "id",
+      "name": "Микола Петрович",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 15,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    },
+    {
+      "id": "id",
+      "name": "Добра людина",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 235.45,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    },
+    {
+      "id": "id",
+      "name": "Микола Петрович",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 105,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    },
+    {
+      "id": "id",
+      "name": "Добра людина",
+      "avatar": "https://placeimg.com/50/50/people",
+      "amount": 1235,
+      "currency": "₴",
+      "date": "2018-01-09T12:30:55.596Z"
+    }
+  ],
+
+  "documents": [
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech",
+      "src2x": "https://placeimg.com/1000/1000/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech"
+    }
+  ],
+
+  "media": [
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech",
+      "src2x": "https://placeimg.com/1000/1000/tech"
+    },
+    {
+      "id": "id",
+      "title": "Акція добра",
+      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+      "src": "https://placeimg.com/300/300/tech"
+    }
+  ]
 }
+
 ```
 
 * # Comment:
 ```js
 {
-  "id": "id",
-  "author_id": "author_id",
-  "author_name": "nicole_kidman",
-  "author": "Nicole Kidman",
-  "avatar": "https://placeimg.com/30/30/people",
-  "created_at": "2020-02-06T09:50:59.178Z",
-  "comment": "I really hate this things.\nIt looks awful. Will never ever enter here.",
-  "likes": 3,
-  "reply_to": "author_id"
-}
-```
-
-* # Recent news:
-```js
-{
-  "id": "id",
-  "avatars": [
-    "https://placeimg.com/30/30/tech",
-    "https://placeimg.com/30/30/people",
-    "https://placeimg.com/30/30/any"
-  ],
-  "title": "Short-named recent news",
-  "description": "These guys rise a pound of vegetables. They like vegetables and long text under photos.",
-  "org_id": "org_id",
-  "org_head": "Tina Kandelaki",
-  "org_head_avatar": "https://placeimg.com/30/30/people",
-  "organization": "ORG giant charity organization of big Charitify company",
-  "created_at": "2019-02-03T12:30:55.596Z"
+    "id": "id",
+    "author.id": "author.id",
+    "author.name": "Дивна дитина",
+    "author.login": "nicole_kidman",
+    "author.avatar": "https://placeimg.com/30/30/people",
+    "comment": "Я не розумію цього. Чого світ такий жорсткий? Добре, що є люди, які роблять добрі справи!",
+    "likes": 2,
+    "reply_to": "",
+    "created_at": "2020-02-06T09:50:59.178Z",
+    "checked": false
 }
 ```
