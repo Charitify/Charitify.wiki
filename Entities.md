@@ -256,7 +256,7 @@
     "id": "id",
     "author.id": "author.id",
     "author.name": "Дивна дитина",
-    "author.login": "nicole_kidman",
+    "author.username": "nicole_kidman",
     "author.avatar": "https://placeimg.com/30/30/people",
     "comment": "Я не розумію цього. Чого світ такий жорсткий? Добре, що є люди, які роблять добрі справи!",
     "likes": 2,
