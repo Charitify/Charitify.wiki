@@ -8,6 +8,7 @@
   "birth": "2000-02-09T12:30:55.596Z",
   "email": "some@email.maybe",
   "tel": "+380959595959",
+  "checked": true,
   "created_at": "2020-02-09T12:30:55.596Z",
   "updated_at": "2020-02-09T12:30:55.596Z",
   "location": {
