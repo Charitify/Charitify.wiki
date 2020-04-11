@@ -77,7 +77,7 @@
 {
   "id": "id",
 
-  "type": "animal",
+  "type": "ANIMAL|OTHER",
   
   "is_liked": true,
 
