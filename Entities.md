@@ -262,6 +262,7 @@
     "likes": 2,
     "reply_to": "",
     "created_at": "2020-02-06T09:50:59.178Z",
+    "updated_at": "2020-02-06T09:50:59.178Z",
     "checked": false
 }
 ```
