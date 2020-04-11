@@ -159,7 +159,8 @@
   "head": {
     "id": "id",
     "name": "Tinaramisimuss el-de-la Kandelakinuskas",
-    "avatar": "https://placeimg.com/50/50/people"
+    "avatar": "https://placeimg.com/50/50/people",
+    "avatar_big": "https://placeimg.com/50/50/people"
   },
 
   "news": News[],
