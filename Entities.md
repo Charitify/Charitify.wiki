@@ -269,7 +269,7 @@
 * # Error:
 ```js
 {
-    "code: 500,
+    "code": 500,
     "type": "Server",
     "message": "Something went wrong"
 }
