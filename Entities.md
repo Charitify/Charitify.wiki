@@ -17,7 +17,7 @@
     "city": "Ivano-Frankivsk",
     "address": "Stusa 1"
   },
-  "role": "GUEST|USER|MODERATOR|ADMIN",
+  "role": "USER|MODERATOR|ADMIN",
   "prefer_field_name": "username"
 }
 ```
