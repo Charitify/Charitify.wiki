@@ -21,6 +21,56 @@
 }
 ```
 
+* # Pet:
+```js
+{
+  "id": "id",
+  "name": "Волтер",
+  "breed": "Jack Russell Terrier",
+  "birth": "2017-02-09T12:30:55.596Z",
+  "sex": "male",
+  "sterilization": false,
+  "character": "Дуже грайливий і милий песик. Любить проводити час з іншими собаками, дуже любить гратись з дітьми",
+  "character_short": "😃",
+
+  "avatars": Media[],
+    
+  "lifestory": [
+    {
+      "date": "2017-02-09T12:30:55.596Z",
+      "title": "Його перший день народження"
+    },
+    {
+      "date": "2017-05-09T12:30:55.596Z",
+      "title": "Ми приютили його з вулиці"
+    },
+    {
+      "date": "2017-09-09T12:30:55.596Z",
+      "title": "Зробили вакцинацію проти бліх"
+    },
+    {
+      "date": "2018-01-09T12:30:55.596Z",
+      "title": "Знайшов для себе улюблену іграшку"
+    }
+  ],
+
+  "vaccination": [
+    {
+      "done": true,
+      "title": "Від бліх"
+    },
+    {
+      "done": true,
+      "title": "Від паразитів"
+    },
+    {
+      "done": false,
+      "title": "Від грибків"
+    }
+  ]
+}
+```
+
 * # Fund:
 ```js
 {
@@ -65,184 +115,15 @@
     "head_avatar": "https://placeimg.com/50/50/people"
   },
 
-  "avatars": [
-    {
-      "id": "id",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/people"
-    },
-    {
-      "id": "id",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/people",
-      "src2x": "https://placeimg.com/1000/1000/people"
-    },
-    {
-      "id": "id",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/people",
-      "src2x": "https://placeimg.com/1000/1000/people"
-    }
-  ],
+  "avatars": Media[],
 
-  "animal": {
-    "id": "id",
-    "name": "Волтер",
-    "breed": "Jack Russell Terrier",
-    "birth": "2017-02-09T12:30:55.596Z",
-    "sex": "male",
-    "sterilization": false,
-    "character": "Дуже грайливий і милий песик. Любить проводити час з іншими собаками, дуже любить гратись з дітьми",
-    "character_short": "😃",
+  "animal": Pet,
 
-    "avatars": [
-      {
-        "id": "id",
-        "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-        "src": "https://placeimg.com/300/300/people"
-      },
-      {
-        "id": "id",
-        "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-        "src": "https://placeimg.com/300/300/people",
-        "src2x": "https://placeimg.com/1000/1000/people"
-      }
-    ],
-    
-    "lifestory": [
-      {
-        "date": "2017-02-09T12:30:55.596Z",
-        "title": "Його перший день народження"
-      },
-      {
-        "date": "2017-05-09T12:30:55.596Z",
-        "title": "Ми приютили його з вулиці"
-      },
-      {
-        "date": "2017-09-09T12:30:55.596Z",
-        "title": "Зробили вакцинацію проти бліх"
-      },
-      {
-        "date": "2018-01-09T12:30:55.596Z",
-        "title": "Знайшов для себе улюблену іграшку"
-      }
-    ],
+  "donators": Donator[],
 
-    "vaccination": [
-      {
-        "done": true,
-        "title": "Від бліх"
-      },
-      {
-        "done": true,
-        "title": "Від паразитів"
-      },
-      {
-        "done": false,
-        "title": "Від грибків"
-      }
-    ]
-  },
+  "documents": Media[],
 
-  "donators": [
-    {
-      "id": "id",
-      "name": "Добра людина",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 5,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    },
-    {
-      "id": "id",
-      "name": "Микола Петрович",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 15,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    },
-    {
-      "id": "id",
-      "name": "Добра людина",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 235.45,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    },
-    {
-      "id": "id",
-      "name": "Микола Петрович",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 105,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    },
-    {
-      "id": "id",
-      "name": "Добра людина",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 1235,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    }
-  ],
-
-  "documents": [
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech",
-      "src2x": "https://placeimg.com/1000/1000/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech",
-      "src2x": "https://placeimg.com/1000/1000/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech"
-    }
-  ],
-
-  "media": [
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech",
-      "src2x": "https://placeimg.com/1000/1000/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech"
-    }
-  ]
+  "media": Media[]
 }
 ```
 
@@ -280,53 +161,7 @@
     "avatar": "https://placeimg.com/50/50/people"
   },
 
-  "news": [
-    {
-       "id": "id1",
-       "src": "https://placeimg.com/50/50/people",
-       "likes": 3,
-       "is_liked": true,
-       "title": "Ми поставили нові будки і пофарбували їх",
-       "subtitle": "Сьогодні була хороша погода і пара зайвих рук для того, щоб обладнати дім наших менших. Вини бігали навколо нас з цікавістю, напевне хотіли вже поскоріш побачити результат.",
-       "created_at": "2020-04-04T12:30:55.596Z"
-    },
-    {
-      "id": "id2",
-      "src": "https://placeimg.com/50/50/people",
-      "likes": 1,
-      "is_liked": false,
-      "title": "завезли корм",
-      "subtitle": "дякуючи вам ми закупили нові коробки корму",
-      "created_at": "2020-04-04T12:30:55.596Z"
-   },
-   {
-       "id": "id3",
-       "src": "https://placeimg.com/50/50/people",
-       "likes": 0,
-       "is_liked": false,
-       "title": "3 песиків взяли додому!",
-       "subtitle": "Троє наших улюбленців нарешті знайшли свої доми",
-       "created_at": "2020-04-04T12:30:55.596Z"
-    },
-    {
-      "id": "id4",
-      "src": "https://placeimg.com/50/50/people",
-      "likes": 23,
-      "is_liked": true,
-      "title": "маленкій Доретті зробили операцію на лапку.",
-      "subtitle": "лікарі сказали, що операція пройшла успішно. Скоро Доретті буде бігати разом з усіма друзями.",
-      "created_at": "2020-04-04T12:30:55.596Z"
-   },
-   {
-      "id": "id5",
-      "src": "https://placeimg.com/50/50/people",
-      "likes": 0,
-      "is_liked": false,
-      "title": "Вже пізня година, надобраніч.",
-      "subtitle": "Всі наші лапки смачно повечеряли і лягли спати. До завтра з новими силами!",
-      "created_at": "2020-04-04T12:30:55.596Z"
-    }
-  ],
+  "news": News[],
   
   "contacts": [
     {
@@ -372,25 +207,7 @@
     "map": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d20985.072890836364!2d24.74703549119322!3d48.8937812401519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4730c391910041fd%3A0x6a789a2223e12e2d!2sBo%20Dim%20Sirka%20.%20Prytulok!5e0!3m2!1sen!2sus!4v1584897512173!5m2!1sen!2sus"
   },
 
-  "avatars": [
-    {
-      "id": "id",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/people"
-    },
-    {
-      "id": "id",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/people",
-      "src2x": "https://placeimg.com/1000/1000/people"
-    },
-    {
-      "id": "id",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/people",
-      "src2x": "https://placeimg.com/1000/1000/people"
-    }
-  ],
+  "avatars": Media[],
 
   "funds": [
     {
@@ -401,133 +218,51 @@
       "currency": "₴",
       "need_sum": 20000,
       "curremt_sum": 3500
-    },
-    {
-      "id": "id",
-      "type": "animal",
-      "title": "Допоможи Сірку",
-      "city": "Львів",
-      "currency": "₴",
-      "need_sum": 20000,
-      "curremt_sum": 3500
-    },
-    {
-      "id": "id",
-      "type": "animal",
-      "title": "Допоможи Сірку",
-      "city": "Львів",
-      "currency": "₴",
-      "need_sum": 20000,
-      "curremt_sum": 3500
-    },
-    {
-      "id": "id",
-      "type": "other",
-      "title": "Збираємо кошти на корм для 100 собак і кішок",
-      "city": "Львів",
-      "currency": "₴",
-      "need_sum": 9000000,
-      "curremt_sum": 350000
-    },
-    {
-      "id": "id",
-      "type": "animal",
-      "title": "Допоможи Сірку",
-      "city": "Львів",
-      "currency": "₴",
-      "need_sum": 20000,
-      "curremt_sum": 3500
     }
   ],
 
-  "donators": [
-    {
-      "id": "id",
-      "name": "Добра людина",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 5,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    },
-    {
-      "id": "id",
-      "name": "Микола Петрович",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 15,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    },
-    {
-      "id": "id",
-      "name": "Добра людина",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 235.45,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    },
-    {
-      "id": "id",
-      "name": "Микола Петрович",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 105,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    },
-    {
-      "id": "id",
-      "name": "Добра людина",
-      "avatar": "https://placeimg.com/50/50/people",
-      "amount": 1235,
-      "currency": "₴",
-      "date": "2018-01-09T12:30:55.596Z"
-    }
-  ],
+  "donators": Donator[],
 
-  "documents": [
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech",
-      "src2x": "https://placeimg.com/1000/1000/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech"
-    }
-  ],
+  "documents": Media[],
 
-  "media": [
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech",
-      "src2x": "https://placeimg.com/1000/1000/tech"
-    },
-    {
-      "id": "id",
-      "title": "Акція добра",
-      "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
-      "src": "https://placeimg.com/300/300/tech"
-    }
-  ]
+  "media": Media[]
 }
+```
 
+* # Donator:
+```js
+{
+  "id": "id",
+  "name": "Добра людина",
+  "avatar": "https://placeimg.com/50/50/people",
+  "amount": 5,
+  "currency": "₴",
+  "date": "2018-01-09T12:30:55.596Z"
+}
+```
+
+* # Media:
+```js
+{
+  "id": "id",
+  "title": "Акція добра",
+  "description": "Цю акцію ми провели 2019-го, літом, коли всі мали можливість",
+  "src": "https://placeimg.com/300/300/people",
+  "src_big": "https://placeimg.com/1000/1000/people"
+}
+```
+
+* # News:
+```js
+{
+   "id": "id1",
+   "src": "https://placeimg.com/50/50/people",
+   "likes": 3,
+   "is_liked": true,
+   "title": "Ми поставили нові будки і пофарбували їх",
+   "subtitle": "Сьогодні була хороша погода і пара зайвих рук для того, щоб обладнати дім наших менших. Вини бігали навколо нас з цікавістю, напевне хотіли вже поскоріш побачити результат.",
+   "created_at": "2020-04-04T12:30:55.596Z"
+}
 ```
 
 * # Comment:
