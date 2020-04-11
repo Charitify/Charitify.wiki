@@ -265,3 +265,12 @@
     "checked": false
 }
 ```
+
+* # Error:
+```js
+{
+    "code: 500,
+    "type": "Server",
+    "message": "Something went wrong"
+}
+```
