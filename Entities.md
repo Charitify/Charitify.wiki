@@ -143,7 +143,7 @@
   "views": 12,
 
   "avatar": "https://placeimg.com/30/30/people",
-  "avatarBig": "https://placeimg.com/300/300/people",
+  "avatar_big": "https://placeimg.com/300/300/people",
 
   "updated_at": "2020-02-09T12:30:55.596Z",
   "created_at": "2020-02-09T12:30:55.596Z",
