@@ -9,6 +9,7 @@
   "email": "some@email.maybe",
   "tel": "+380959595959",
   "created_at": "2020-02-09T12:30:55.596Z",
+  "updated_at": "2020-02-09T12:30:55.596Z",
   "location": {
     "lat": 48.9226,
     "lng": 24.7111,
