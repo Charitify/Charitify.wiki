@@ -260,6 +260,7 @@
     "author.avatar": "https://placeimg.com/30/30/people",
     "comment": "Я не розумію цього. Чого світ такий жорсткий? Добре, що є люди, які роблять добрі справи!",
     "likes": 2,
+    "is_liked": true,
     "reply_to": "",
     "created_at": "2020-02-06T09:50:59.178Z",
     "updated_at": "2020-02-06T09:50:59.178Z",
